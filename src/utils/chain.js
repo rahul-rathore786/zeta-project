@@ -98,6 +98,19 @@ export const NETWORKS = {
     rpcUrls: ["https://rpc.hyperliquid-testnet.xyz/evm"],
     blockExplorerUrls: ["https://app.hyperliquid-testnet.xyz/explorer"],
   },
+  // add zeta testnet
+  ZETA_TESTNET: {
+    chainId: "0x168",
+    chainIdDecimal: 7001,
+    chainName: "Zeta Testnet",
+    nativeCurrency: {
+      name: "Zeta",
+      symbol: "ZETA",
+      decimals: 18,
+    },
+    rpcUrls: ["https://zetachain-athens.g.allthatnode.com/archive/evm"],
+    blockExplorerUrls: ["https://athens.explorer.zetachain.com/"],
+  },
 };
 
 /**

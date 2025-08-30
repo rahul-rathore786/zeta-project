@@ -12,24 +12,23 @@ Here's how it works:
 
 ## Submission Information
 
-- Live website: [link](https://hyper-liquid-project.vercel.app/)
+- Live website: [link](https://zeta-project.vercel.app/)
 - Presentation video: [link](https://www.youtube.com/watch?v=QwiWn4BRBUA)
-- Hackathon submission: [link](https://taikai.network/hl-hackathon-organizers/hackathons/hl-hackathon/projects/cmeh0gbnd014qh6qin6lkfa89/idea)
 
 ---
 
 ## 📜 Deployment Notes
 
-#### Hyper-liquid Testnet
+#### zeta Testnet
 
 The smart contracts are already deployed on the **Hyper liquid Testnet** at the following addresses:
 
 | Contract Name | Address                                      |
 | ------------- | -------------------------------------------- |
-| **DappWorks** | `0x9C61915021e997bF60007f2474511F889fB0eFF3` |
-| **USDT**      | `0x10a8bE5486dEFe137e957F6a78CcF81880423F31` |
+| **DappWorks** | `0xF2011cFE8E379A4A890A7f1a5CDCC61629A2FA6b` |
+| **USDT**      | `0x7BBfC9Ea272595D794990A8C2ea615d95ECe3673` |
 
-🔗 _You can visit the [Hyper-liquid Testnet Explorer](https://app.hyperliquid-testnet.xyz/explorer) to check the transactions._
+🔗 _You can visit the [zeta Testnet Explorer](https://athens.explorer.zetachain.com/) to check the transactions._
 
 ---
 
@@ -254,7 +253,7 @@ change file name .env.example to .env and add the environment variables in the .
 - **Backend (Smart Contracts)**: Solidity, Hardhat, OpenZeppelin Contracts, Node.js, Express.js, @google/generative-ai
 - **Chat Functionality**: CometChat
 - **Package Manager**: pnpm
-- **Blockchain**: Hyper-liquid Testnet
+- **Blockchain**: zeta Testnet
 - **AI**: Custom AI model for code evaluation and dispute resolution (integrated with Gemini API)
 
 ## Additional Notes

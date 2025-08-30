@@ -100,7 +100,7 @@ export const NETWORKS = {
   },
   // add zeta testnet
   ZETA_TESTNET: {
-    chainId: "0x168",
+    chainId: "0x1B59",
     chainIdDecimal: 7001,
     chainName: "Zeta Testnet",
     nativeCurrency: {
